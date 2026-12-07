@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: macroverse
+Version: 0.1.0
+Summary: A quantitative macroeconomic research platform
+Requires-Python: >3.10
